@@ -1,0 +1,46 @@
+Bacteria,Disease,Direction,Replication_Count,Evidence_Confidence
+Faecalibacterium,Parkinson’s Disease,-1,6+,High
+Roseburia,Parkinson’s Disease,-1,5+,High
+Prevotella,Parkinson’s Disease,-1,6+,High
+Coprococcus,Parkinson’s Disease,-1,4+,Moderate–High
+Akkermansia,Parkinson’s Disease,1,6+,High
+Enterobacteriaceae,Parkinson’s Disease,1,5+,High
+Bilophila,Parkinson’s Disease,1,3+,Moderate
+Lactobacillus,Parkinson’s Disease,1,3+,Moderate
+Bifidobacterium,Parkinson’s Disease,1,2–3,Moderate
+Alistipes,Parkinson’s Disease,1,2–3,Moderate
+Bifidobacterium,Alzheimer’s Disease,-1,4+,Moderate–High
+Faecalibacterium,Alzheimer’s Disease,-1,4+,Moderate–High
+Roseburia,Alzheimer’s Disease,-1,3+,Moderate
+Eubacterium rectale,Alzheimer’s Disease,-1,3+,Moderate
+Prevotella,Alzheimer’s Disease,-1,2–3,Moderate
+Coprococcus,Alzheimer’s Disease,-1,2–3,Moderate
+Proteobacteria,Alzheimer’s Disease,1,5+,High
+Escherichia/Shigella,Alzheimer’s Disease,1,4+,Moderate–High
+Enterobacteriaceae,Alzheimer’s Disease,1,4+,Moderate–High
+Collinsella,Alzheimer’s Disease,1,2–3,Moderate
+Alistipes,Alzheimer’s Disease,1,2–3,Moderate
+Akkermansia,Alzheimer’s Disease,,2–3,Emerging–Moderate
+Bacteroides,Alzheimer’s Disease,,2–3,Emerging–Moderate
+SCFA-producing bacteria,Alzheimer’s Disease,-1,5+,High
+Faecalibacterium,Autism Spectrum Disorder (ASD),-1,4,Moderate–High
+Bacteroides,Autism Spectrum Disorder (ASD),-1,4,Moderate–High
+Parabacteroides,Autism Spectrum Disorder (ASD),-1,3,Moderate
+Subdoligranulum,Autism Spectrum Disorder (ASD),-1,2,Moderate
+Dialister,Autism Spectrum Disorder (ASD),-1,2,Moderate
+Phascolarctobacterium,Autism Spectrum Disorder (ASD),-1,3,Moderate
+Coprococcus,Autism Spectrum Disorder (ASD),-1,3,Moderate
+Bifidobacterium,Autism Spectrum Disorder (ASD),1,5,High
+Collinsella,Autism Spectrum Disorder (ASD),1,4,Moderate–High
+Enterococcus,Autism Spectrum Disorder (ASD),1,3,Moderate
+Bilophila,Autism Spectrum Disorder (ASD),1,3,Moderate
+Alistipes,Autism Spectrum Disorder (ASD),1,3,Moderate
+Clostridium,Autism Spectrum Disorder (ASD),1,4,Moderate–High
+Streptococcus,Autism Spectrum Disorder (ASD),1,2,Moderate
+Lachnospiraceae,Autism Spectrum Disorder (ASD),1,2,Moderate
+Peptostreptococcaceae,Autism Spectrum Disorder (ASD),1,2,Moderate
+Veillonella,Autism Spectrum Disorder (ASD),1,2,Moderate
+Akkermansia,Multiple Sclerosis (MS),1,5+ studies,Strong
+Prevotella,Multiple Sclerosis (MS),-1,5+ studies,Strong
+Faecalibacterium,Multiple Sclerosis (MS),-1,3–4 studies,Moderate
+Methanobrevibacter,Multiple Sclerosis (MS),1,2–3 studies,Moderate
